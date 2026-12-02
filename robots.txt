@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://minifox7.github.io/sitemap.xml
